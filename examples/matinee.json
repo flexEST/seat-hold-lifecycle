@@ -1,0 +1,16 @@
+{
+  "asOf": 85,
+  "seats": ["B01", "A04", "A05", "B02"],
+  "events": [
+    {"id":"hold-201","at":10,"seq":0,"kind":"hold","seat":"A04","holder":"guest-a","ttl":30},
+    {"id":"try-202","at":15,"seq":0,"kind":"hold","seat":"A04","holder":"guest-b","ttl":30},
+    {"id":"seat-203","at":40,"seq":1,"kind":"hold","seat":"A04","holder":"guest-b","ttl":35},
+    {"id":"late-204","at":40,"seq":0,"kind":"claim","seat":"A04","holder":"guest-a","holdId":"hold-201"},
+    {"id":"claim-205","at":50,"seq":0,"kind":"claim","seat":"A04","holder":"guest-b","holdId":"seat-203"},
+    {"id":"claim-205","at":50,"seq":0,"kind":"claim","seat":"A04","holder":"guest-b","holdId":"seat-203"},
+    {"id":"hold-206","at":52,"seq":0,"kind":"hold","seat":"A05","holder":"guest-c","ttl":30},
+    {"id":"release-207","at":60,"seq":0,"kind":"release","seat":"A05","holder":"guest-c","holdId":"hold-206"},
+    {"id":"hold-208","at":70,"seq":0,"kind":"hold","seat":"B01","holder":"guest-d","ttl":10},
+    {"id":"hold-209","at":75,"seq":0,"kind":"hold","seat":"B02","holder":"guest-e","ttl":20}
+  ]
+}
